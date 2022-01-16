@@ -1,19 +1,11 @@
-# **Marketplace Maps**
-***
-## **[Fried Chicken Island](https://www.minecraft.net/en-us/marketplace/pdp?id=31defbbf-2e4b-489e-a2f0-f2b5ce0d5aeb)**
-#### `Team` : Voxel Lab Studios
-#### `Position` : Project Manager, Builder, Behavior Specialist, Command Block Engineer, & various resource work.
-***
-## **[F.C.I Legacy](https://www.voxellabstudios.com/post/cali-don-s-fried-chicken-island)**
-#### `Team` : RedcrewMC
-#### `Position` : Project Manager, Behavior Specialist, Builder & various resource work.
-***
-## **Between Us**
-#### `Team` : RedcrewMC
-#### `Position` : Project Manager, Builder, Command Block Enginneer & Behavior Specialist.
-***
-## **Skylantis**
-#### `Team` : RedcrewMC
-#### `Position` : Project Manager & Builder.
-***
+CaliFerr:
+I currently have 10 years of building experience and can build in both Java and Bedrock editions of Minecraft. I do interiors, environment terraforming, and structures. Along with building, I am familiar with animating and programing particles in Bedrock Edition. I am also familiar with programming command chains and functions.
 
+Tools I am familiar with:
+- World Edit
+- Blockbench
+- Snowstorm
+- Photoshop
+- Adobe Premiere Pro
+- Adobe After Effects
+- Blender
