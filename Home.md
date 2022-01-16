@@ -1,3 +1,8 @@
-Hi! Im CaliFerr:
-
-I currently have 10 years of building experience and can build in both Java and Bedrock editions of Minecraft. I do interiors, environment terraforming, and structures. Along with building, I am familiar with animating and programing particles in Bedrock Edition. I am also familiar with programming command chains and functions.
+# Hi i'm Cali!
+I'm the Co-Founder & Frontend Developer for Voxel Lab Studios.
+***
+### [About Me](https://github.com/CaliFerr/CaliFerr/wiki/Bio)
+### [Portfolio](https://github.com/CaliFerr/CaliFerr/wiki/Portfolio)
+### [Resume](https://github.com/CaliFerr/CaliFerr/wiki/Resume)
+### [My Team's Website](https://www.voxellabstudios.com)
+***
